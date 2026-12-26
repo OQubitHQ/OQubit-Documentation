@@ -21,24 +21,21 @@ Learn how to use the main components of OQubit.
 * [StateVectors](user-guide/statevectors.md) — Represent and manipulate multi-qubit states.
 * [Gates](user-guide/gates.md) — Work with quantum gates and operators.
 OQubit.
+* [Measurements](user-guide/measurements.md) - Work with Quantum Measurements.
+* [Algorithms](user-guide/algorithms.md) - Work with Basic Quantum Algorithms
+* [Density-Matrix](user-guide/density_matrix.md) - Work with Density Matrices.
+* [Noise](user-guide/noise.md) - Work with Quantum Noises.
+* [Quantum-Channel] - Work with the Quantum Channels.
 
-### Development
-
-Documentation for contributors and developers.
-
-* [Architecture](development/architecture.md) — Understand the structure of OQubit.
 ## Examples
 
-Practical examples and Jupyter notebooks are available in the repository's [`examples/`](../examples/) directory.
+Practical examples and Jupyter notebooks are available in the repository's [Examples](https://github.com/OQubitHQ/OQubit-Examples) directory.
 
 ## Project Resources
 
-* [Main README](../README.md)
-* [Changelog](../CHANGELOG.md)
-* [Contributing Guide](../CONTRIBUTING.md)
-* [Code of Conduct](../CODE_OF_CONDUCT.md)
-* [Security Policy](../SECURITY.md)
-* [Citation](../CITATION.cff)
+* [Main repo](https://github.com/OQubitHQ/OQubit/)
+* [Bindings](https://github.com/OQubitHQ/OQubit-Bindings/)
+* [Examples](https://github.com/OQubitHQ/OQubit-Examples/)
 
 ## Documentation Status
 
